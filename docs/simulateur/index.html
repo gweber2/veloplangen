@@ -1,0 +1,587 @@
+<!doctype html>
+<html class="no-js hasgovbar" lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://use.typekit.net https://p.typekit.net; font-src 'self' https://use.typekit.net; img-src 'self' https://p.typekit.net; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+        <meta name="referrer" content="strict-origin-when-cross-origin">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>Quelle place pour le vélo dans ma rue ?</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://use.typekit.net/aon7owr.css">
+        <link rel="stylesheet" href="../css/cookiecontrol.css">
+        <link rel="stylesheet" href="../css/main.css">
+        <link rel="stylesheet" href="../css/static.css">
+        <link rel="icon" type="image/png" href="../favicon-32x32.png" sizes="32x32">
+        <link rel="icon" type="image/png" href="../favicon-16x16.png" sizes="16x16">
+        <link rel="shortcut icon" href="../favicon.ico">
+    </head>
+    <body>
+        <div id="govbar" class="govbar">
+            <a class="govbar-logo" href="https://gouvernement.lu" target="_blank" rel="noopener" title="Gouvernement du Grand-Duché de Luxembourg (nouvelle fenêtre)">
+                <img src="../img/gov-light.png" srcset="../img/gov-light-2x.png 2x" alt="Gouvernement du Grand-Duché de Luxembourg">
+            </a>
+            <ul class="govbar-links">
+                <li><a class="govbar-link" href="https://luxembourg.lu" target="_blank" rel="noopener" title="luxembourg.lu (nouvelle fenêtre)">luxembourg.lu</a></li>
+                <li><a class="govbar-link" href="https://guichet.lu" target="_blank" rel="noopener" title="guichet.lu (nouvelle fenêtre)">guichet.lu</a></li>
+                <li><a class="govbar-link" href="https://gouvernement.lu" target="_blank" rel="noopener" title="gouvernement.lu (nouvelle fenêtre)">gouvernement.lu</a></li>
+                <li><a class="govbar-link govbar-more" href="https://etat.lu/" target="_blank" rel="noopener" title="L’annuaire des sites internets publics luxembourgeois (nouvelle fenêtre)">Autres sites</a></li>
+            </ul>
+        </div>
+        <header aria-role="banner">
+            <span id="logo" title="Logo Le Gouvernement du Grand-Duché de Luxembourg - Ministère de la Mobilité et des Travaux publics"></span>
+            <div class="wrapper clearfix">
+                <a href="../" class="backtohome calltoaction secondary">Retour à l'accueil</a>
+            </div>
+        </header>
+
+        <!-- Contact form archived while email links are active.
+        <form id="contactForm" method="post" enctype="multipart/form-data" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <a href="#" id="closeForm" aria-label="Fermer">&times;</a>
+    <div class="wrapper clearfix">
+        <div class="inner">
+        <fieldset>
+            <legend id="contactTitle">Contactez-nous</legend>
+            <label for="contactName">Prénom et nom<b><sup>*</sup></b></label>
+            <input required type="text" value="" id="contactName" name="contactName"/>
+            <label for="contactEmail">Email<b><sup>*</sup></b></label>
+            <input required type="email" value="" id="contactEmail" name="contactEmail"/>
+            <label for="contactMessage">Message<b><sup>*</sup></b></label>
+            <textarea required id="contactMessage" name="contactMessage"></textarea>
+            <label for="contactAttachment">Charger une image</label>
+            <label id="fileupload" for="contactAttachment"><span class="default">Ajouter une image</span><span class="success">Image chargée</span></label>
+            <input class="contact-file" type="file" id="contactAttachment" name="attachment" accept=".jpg,.jpeg,.gif,.png,.pdf" aria-describedby="contactFileDetails"/>
+            <span class="filedetails" id="contactFileDetails">Max. 10 Mo, JPG/GIF/PNG/PDF</span>
+            <p class="requiredfields"><b><sup>*</sup></b> Champs obligatoires</p>
+            <label for="contactAccept"><input type="checkbox" name="contactAccept" id="contactAccept" value="1" required> J'ai lu et j'accepte la <a href="../politique-confidentialite/" target="_blank" rel="noopener" title="Politique de confidentialité - nouvelle fenêtre">politique&nbsp;de&nbsp;confidentialité</a>.</label>
+            <button type="submit" class="calltoaction">Envoyer</button>
+            <div id="contactFeedback" role="status">Envoi en cours...</div>
+        </fieldset>
+        </div>
+    </div>
+</form>
+        -->
+        <main id="mainContainer" class="platform" aria-role="main">
+            <span class="bg"></span>
+            <div class="centerContainer">
+                <div id="intro" class="active">
+                    <div class="wrapper clearfix">
+                        <!--<div class="col col2">&nbsp;</div>-->
+                        <div class="col col8">
+                            <h1>Quelle place pour le vélo dans ma rue&nbsp;?</h1>
+                            <p>Le simulateur ci-dessous permet d’identifier comment la circulation cycliste pourrait être intégrée dans un espace-rue spécifique. A noter que le simulateur ne propose que les solutions avec le même type d’aménagement cyclable dans les deux sens de la circulation. Par ailleurs, l’espace réservé à la circulation motorisée est toujours considéré avec des dimensions minimales et une seule voie de circulation par sens. En fonction de la situation précise, une largeur de chaussée plus importante ou un plus grand nombre de voies peut être nécessaire.</p>
+                            
+                            <button class="calltoaction">Démarrer le simulateur</button>
+                        </div>
+                        <div class="col col4">
+                            <p>Seuls des hommes et des femmes de l’art peuvent&nbsp;:</p>
+                            <ul>
+                                <li>confirmer la faisabilité sur le terrain;</li>
+                                <li>élaborer une planification détaillée aussi bien de la section courante que des intersections;</li>
+                                <li>proposer le cas échéant des solutions asymétriques telle que, par exemple, une voie cyclable uniquement dans le sens de la montée.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div id="streetType">
+                    <div class="question wrapper clearfix active" id="question_circulation">
+                        <div class="col col12">
+                            <div class="firststep">
+                                <h2>Quelle est la circulation dans la rue&nbsp;?</h2>
+                                <p>Choisissez le type de circulation.</p>
+                            </div>
+                            <div class="iteration">
+                                <h2>Est-il possible de passer la rue à sens unique ?</h2>
+                                <p>Choisissez si c'est possible de changer le sens de la rue.</p>
+                            </div>
+                            <hr>
+                            <ul class="options clearfix">
+                                <li class="col col2 active"><a href="#" class="setter" data-input="carriageway" data-value="single"><span class="sign"><img src="../img/one-way.svg" alt=""/></span><span class="text">Trafic motorisé à sens unique</span></a></li>
+                                <li class="col col2 active"><a href="#" class="setter" data-input="carriageway" data-value="double"><span class="sign"><img src="../img/two-way.svg" alt=""/></span><span class="text">Trafic motorisé à double sens</span></a></li>
+                                <li class="col col2 active"><a href="#" class="setter" data-input="carriageway" data-value="pedestrian"><span class="sign"><img src="../img/pedestrian.svg" alt=""/></span><span class="text">Zone piétonne</span></a></li>
+                            </ul>
+                            <hr>
+                            <a href="#" class="iteration calltoaction secondary" id="skipDirection">Non, ce n'est pas possible</a>
+                            <button class="backbt">Retour</button>
+                        </div>
+                    </div>
+                    <div class="question wrapper clearfix" id="question_vitesse">
+                        <div class="col col12"> 
+                            <div class="firststep">
+                                <h2>Quelle est la vitesse autorisée&nbsp;?</h2>
+                                <p>Choisissez la vitesse de circulation autorisée.</p>
+                            </div>
+                            <div class="iteration">
+                                <h2>Est-il possible de réduire la vitesse&nbsp;?</h2>
+                                <p>Selectionnez la vitesse possible.</p>
+                            </div>
+                            <hr>
+                            
+                            <ul class="options clearfix">
+                                <li class="col col2 active"><a href="#" class="setter" data-input="speed" data-value="speed_30"><span class="sign"><img src="../img/speed_30.svg" alt=""/></span><span class="text">30&nbsp;km/h</span></a></li>
+                                <li class="col col2 active"><a href="#" class="setter" data-input="speed" data-value="speed_50"><span class="sign"><img src="../img/speed_50.svg" alt=""/></span><span class="text">50&nbsp;km/h</span></a></li>
+                                <li class="col col2 active"><a href="#" class="setter" data-input="speed" data-value="speed_70"><span class="sign"><img src="../img/speed_70.svg" alt=""/></span><span class="text">70&nbsp;-90&nbsp;km/h</span></a></li>
+                                <!--<li class="col col2 active"><a href="#" class="setter" data-input="speed" data-value="speed_90"><span class="sign"><img src="../img/speed_90.svg" alt=""/></span><span class="text">90&nbsp;km/h</span></a></li>-->
+                            </ul>
+                            <hr>
+                            <a href="#" class="iteration calltoaction secondary" id="skipSpeed">Non, ce n'est pas possible</a>
+                            <button class="backbt">Retour</button>
+                        </div>
+                    </div>
+                    <div class="question wrapper clearfix" id="question_volume">
+                        <div class="col col12">
+                            <div class="clearfix subquestion active">
+                                <h2>Quel est le volume de trafic&nbsp;?</h2>
+                                <p>Choisissez le nombre de véhicules motorisés dans l’heure la plus chargée du jour, les deux sens confondus.</p>
+                                <hr>
+                                <div class="col col2">
+                                    <div class="question_thumb" id="question_thumb_car"><img src="../img/car.svg" alt=""/></div>
+                                </div>
+                                <fieldset class="col col9" id="question_fieldset_car">
+                                    <label for="traffic_vol_low">
+                                        <input type="radio" name="traffic_vol" id="traffic_vol_low" value="low"/>
+                                        <span><b>Faible</b> (jusqu'à <b>300</b> véhicules/h)</span>
+                                    </label>
+                                    <label for="traffic_vol_mid">
+                                        <input type="radio" name="traffic_vol" id="traffic_vol_mid" value="mid"/>
+                                        <span><b>Moyen</b> (entre <b>300</b> et <b>700</b> véhicules/h)</span>
+                                    </label>
+                                    <label for="traffic_vol_high">
+                                        <input type="radio" name="traffic_vol" id="traffic_vol_high" value="high"/>
+                                        <span><b>Important</b> (plus de <b>700</b> véhicules/h)</span>
+                                    </label>
+                                    <label for="traffic_vol_custom">
+                                        <input type="radio" name="traffic_vol" id="traffic_vol_custom" value="custom"/>
+                                        <span>Spécifier une <b>valeur précise</b></span>
+                                    </label>
+                                    <label for="traffic_vol_custom_nr" id="traffic_vol_custom_nr_label">
+                                        <input type="text" name="traffic_vol_custom_nr" maxlength="4" id="traffic_vol_custom_nr" class="numeric"/>
+                                        <span>véhicules/h</span>
+                                    </label>
+                                </fieldset>
+                                <hr/>
+                                <button class="backbt">Retour</button>
+                                <button class="calltoaction">Suivant</button><br/><br/>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="question wrapper clearfix" id="question_pl">
+                        <div class="col col12">
+                            <div class="clearfix subquestion ">
+                                <h2>Quel est le pourcentage de poids lourds&nbsp;?</h2>
+                                <p>Choisissez le pourcentage de poids lourds (camions, bus) par heure en moyenne.</p>
+                                <hr/>
+                                <div class="col col2">
+                                    <div class="question_thumb" id="question_thumb_bus"><img src="../img/truck_opaque.svg" alt=""/></div>
+                                </div>
+                                <fieldset class="col col9" id="question_fieldset_bus">
+                                    <label for="truck_percent_low">
+                                        <input type="radio" name="truck_percent" id="truck_percent_low" value="low">
+                                        <span><b>Faible</b> (jusqu'à 5%)</span>
+                                    </label>
+                                    <label for="truck_percent_high">
+                                        <input type="radio" name="truck_percent" id="truck_percent_high" value="high">
+                                        <span><b>Important</b> (plus de 5%)</span>
+                                    </label>
+                                </fieldset>
+                                <hr/>
+                                <button class="backbt">Retour</button>
+                                <button class="calltoaction">Suivant</button><br/><br/>
+                            </div>
+                        </div>
+                    </div>
+                    <!--<div class="question wrapper clearfix">
+                        <div class="col col12">
+                            <div class="clearfix subquestion ">
+                                <h2>Quelle est l'inclinaison de la pente&nbsp;?</h2>
+                                <p>Si présent, quel est le degré d'inclinaison de la pente&nbsp;?</p>
+                                <hr/>
+                                <div class="col col2">
+                                    <div class="question_thumb" id="question_thumb_angle"><img src="../img/angle_low.svg" alt=""/></div>
+                                </div>
+                                <fieldset class="col col9" id="question_fieldset_angle">
+                                    <label for="inclination_percent_low">
+                                        <input type="radio" name="inclination_percent" id="inclination_percent_low" value="low">
+                                        <span><b>Faible</b> (jusqu'à 5%)</span>
+                                    </label>
+                                    <label for="inclination_percent_high">
+                                        <input type="radio" name="inclination_percent" id="inclination_percent_high" value="high">
+                                        <span><b>Important</b> (plus de 5%)</span>
+                                    </label>
+                                </fieldset>
+                                <hr/>
+                                <button class="backbt">Retour</button>
+                                <button class="calltoaction">Suivant</button><br/><br/>
+                            </div>
+                        </div>
+                    </div>-->
+                    <div class="question wrapper clearfix" id="question_dimension">
+                        <div>
+                            <form class="col col12" novalidate>
+                                <h2>Quelle est la largeur de la chaussée&nbsp;?</h2>
+                                <p>Indiquez la largeur de la chaussée (espace dédié à la circulation du trafic motorisé).</p>
+                                <hr>
+                                <label for="street_width" id="street_width_label"><input  maxlength="4" class="numeric" type="text" value="" name="street_width" placeholder="0,0" id="street_width"/><span>mètre(s)</span></label>
+                                <hr>
+                            </form>
+                            <button class="backbt">Retour</button>
+                            <button class="calltoaction">Suivant</button><br/><br/>
+                        </div>
+                    </div>
+                    <div class="question wrapper clearfix" id="question_constructor">
+                        <div class="col col12">
+                            <h2>Quels éléments composent les espaces latéraux&nbsp;?</h2>
+                            <p>Veuillez ajouter les différents éléments (trottoirs, stationnements, etc.) à gauche et à droite.</p>
+                        </div>
+                    </div>
+                    <div class="question wrapper clearfix" id="question_selector">
+                        <div class="col col12">
+                            <h2>Quels éléments voulez-vous intégrer dans la simulation&nbsp;?</h2>
+                            <p>Cochez les éléments qui peuvent être reconfigurés en faveur de la circulation cycliste.</p>
+                            <p>Même si l'espace piéton est sélectionné, il sera tenu compte de la nécessité de maintenir un espace piéton dans l'élaboration des résultats.</p>
+                            <p>Ne pas sélectionner le stationnement si ce dernier doit être conservé.</p>
+                        </div>
+                    </div>
+                    <div class="wrapper clearfix" id="simContainer">
+                        <div class="col col8">
+
+                        <div class="simscroll">
+                            <div id="simulator">
+                                <div class="block active" id="fill_left">&nbsp;</div>
+                                <div class="block single" id="road" data-block="road" class="chosen">
+                                    <a href="#" class="editbt" title="Modifier la taille de la chaussée"></a>
+                                    <div class="leftTraffic trafficSide">
+                                        <div class="car"><img src="../img/car_opaque.svg" alt=""/></div>
+                                        <div class="car"><img src="../img/car_opaque.svg" alt=""/></div>
+                                        <div class="car"><img src="../img/car_opaque.svg" alt=""/></div>
+                                        <div class="bus"><img src="../img/truck_opaque.svg" alt=""/></div>
+                                    </div>
+                                    <div class="rightTraffic trafficSide">
+                                        <div class="car"><img src="../img/car_back_opaque.svg" alt=""/></div>
+                                        <div class="car"><img src="../img/car_back_opaque.svg" alt=""/></div>
+                                        <div class="car"><img src="../img/car_back_opaque.svg" alt=""/></div>
+                                        <div class="bus"><img src="../img/bus_back_opaque.svg" alt=""/></div>
+                                    </div>
+                                    <div class="dimensions"></div>
+                                    <div class="type">Chaussée</div>
+                                </div>
+                                <div class="block active" id="fill_right">&nbsp;</div>
+                            </div>
+                        </div>
+                    
+                        <div class="clearfix" id="button_holder">
+                            <div class="active" id="add_left">Ajouter un élément à gauche</div>
+                            <div class="active" id="add_right">Ajouter un élément à droite</div>
+                        </div>
+                        <div class="recap">
+                            <div class="title">
+                                Vos critères sélectionnés
+                            </div>
+                            <div class="circulationSense">
+                                <div class="single">
+                                    <img src="../img/one-way.svg" alt=""/>
+                                    <span>Sens&nbsp;unique</span>
+                                </div>
+                                <div class="double">
+                                    <img src="../img/two-way.svg" alt=""/>
+                                    <span>Double&nbsp;sens</span>
+                                </div>
+                                <div class="pedestrian">
+                                    <img src="../img/pedestrian.svg" alt=""/>
+                                    <span>Piétonne</span>
+                                </div>
+                            </div>
+                            <div class="speedLimit">
+                                <img src="../img/speed_50.svg" alt=""/>
+                                <span><b>50</b> km/h</span>
+                            </div>
+                            <div class="circulationVolume">
+                                <div class="low">
+                                    <img src="../img/car.svg" alt="">
+                                </div>
+                                <div class="mid">
+                                    <img src="../img/car_2.svg" alt="">
+                                </div>
+                                <div class="high">
+                                    <img src="../img/car_3.svg" alt="">
+                                </div>
+                                <span><b></b>&nbsp;v/h</span>
+                            </div>
+                            <div class="heavyLoad">
+                                <div class="low">
+                                    <img src="../img/truck_opaque.svg" alt=""/>
+                                    <span>&lt;5%</span>
+                                </div>
+                                <div class="high">
+                                    <img src="../img/bus_truck_2.svg" alt=""/>
+                                    <span>&gt;5%</span>
+                                </div>
+                            </div>
+                            
+                            <!--<div class="circulationAngle">
+                                <div class="low">
+                                    <img src="../img/angle_low.svg" alt=""/>
+                                    <span>&lt;5%</span>
+                                </div>
+                                <div class="high">
+                                    <img src="../img/angle_high.svg" alt=""/>
+                                    <span>&gt;5%</span>
+                                </div>
+                            </div>-->
+                        </div>
+                        <button class="backbt">Retour</button>
+                        <button class="calltoaction secondary" id="allToggle">Tout choisir</button>
+                        <button class="calltoaction" id="simSubmit">Suivant</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="noresponses">
+                    <div class="wrapper clearfix">
+                        <div class="col col12">
+                            <!--<h1>Malheureusement,</h1>-->
+                            <h2>Aucune&nbsp;solution&nbsp;ne&nbsp;semble correspondre&nbsp;à&nbsp;vos&nbsp;critères</h2>
+                            <p>Cette version du simulateur ne propose aucun aménagement pour la situation définie.</p>
+                            <p class="simulation-note">Les résultats de cette version sont indicatifs et calculés à partir des fiches publiées. Vérifiez les conditions d’application dans les fiches.</p>
+                            <p>Vous pouvez refaire une simulation en modifiant certains paramètres (p.ex permettre à davantage d’éléments des espaces latéraux d’être reconfigurés, simuler l’achat de terrain en ajoutant une bande d’espace libre, abaisser la vitesse autorisée, changer une circulation du trafic motorisé à double sens en un sens-unique etc.)</p>
+                            <button class="calltoaction negative doRestart">Recommencer intégralement</button>
+                            <button class="calltoaction doIteration">Modifier certains critères</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="responses">
+                    <div class="wrapper clearfix">
+                        <div class="col col12">
+                            <h1>Résultats</h1>
+                            <p>Avec les informations fournies, les solutions suivantes sont envisageables à priori. Une étude détaillée est nécessaire pour vérifier la faisabilité en regard de l’ensemble des contraintes du tronçon, pour assurer une continuité de l’aménagement aux intersections et pour identifier éventuellement des aménagements asymétriques.</p>
+                            <h2>Solutions possibles à priori</h2>
+                            <p>Ci-dessous, vous pouvez télécharger les «&nbsp;fact sheets&nbsp;» (en langue allemande) qui correspondent aux solutions proposées.</p>
+                            
+                        </div>
+                        <p class="simulation-note col col12">Les résultats de cette version sont indicatifs et calculés à partir des fiches publiées. Vérifiez les conditions d’application dans les fiches.</p>
+                        <ul class="brochureslist clearfix col col12">
+                          
+                        </ul>
+                        <!--<ul class="results clearfix"></ul>-->
+                        <div class="col col12">
+                            <button class="calltoaction negative doRestart">Refaire une simulation</button>
+                            <button class="calltoaction doIteration">Modifier certains critères</button>
+                            <a href="../" class="calltoaction negative floatright">Retour à la page d'accueil</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <form novalidate id="dimensionEditor" aria-role="dialog">
+            <div>
+                <div>
+                    <div id="dimensionBox">
+                         <div class="blockVisual">
+                             <div class="size">
+                                <div>
+                                    <div>
+                                        
+                                        <label for="element_dim">
+                                            <span class="desc"><strong></strong><br/>Veuillez indiquer la dimension de cet élément de la route :</span>
+                                            <input maxlength="4" type="text" value="" class="numeric" id="element_dim"/>
+                                            <span class="meters">mètre(s)</span>
+                                        </label>
+                                    </div>
+                                </div>
+                             </div>
+                        </div>
+                        <button class="dimensionConfirm calltoaction">Mettre à jour</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+        <div id="blockConstructor" aria-role="dialog">
+            <div>
+                <div>
+                    <div class="wrapper clearfix">
+                        <h4 class="col col12">Choisissez le bloc à insérer</h4>
+                        <ul id="buildingBlocks" class="clearfix">
+                            
+                            <li class="col col3 isparking">
+                                <a href="#" title="Ajouter un bloc parking au profil de la route" data-block="parking">
+                                    <div class="blockVisual">
+                                         <img src="../img/block_parking_new.svg" class="right" alt="Bloc parking"/>
+                                         <form novalidate class="size">
+                                            <div>
+                                                <div>
+                                                    <label for="dim_bloc_parking">
+                                                        <span class="desc">Veuillez indiquer la dimension de cet élément de la route :</span>
+                                                        <input maxlength="4" type="text" value="" placeholder="2" class="numeric" id="dim_bloc_parking"/>
+                                                        <span class="meters">m</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                         </form>
+                                    </div>
+                                    <span class="blockTitle">Parking</span>
+                                    <button class="blockConfirm calltoaction">Insérer</button>
+                                </a>
+                            </li>
+                            <li class="col col3 isobstructing isparking">
+                                <a href="#" title="Ajouter un bloc parking avec obstacles au profil de la route" data-block="parking-with-obstacles">
+                                    <div class="blockVisual">
+                                         <img src="../img/block_parking_new_2.svg" class="right" alt="Bloc parking avec obstacles"/>
+                                         <form novalidate class="size">
+                                            <div>
+                                                <div>
+                                                    <label for="dim_bloc_parking_obs">
+                                                        <span class="desc">Veuillez indiquer la dimension de cet élément de la route :</span>
+                                                        <input maxlength="4" type="text" value="" placeholder="2" class="numeric" id="dim_bloc_parking_obs"/>
+                                                        <span class="meters">mètre(s)</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                         </form>
+                                    </div>
+                                    <span class="blockTitle">Parking entre obstacles</span>
+                                    <button class="blockConfirm calltoaction">Insérer</button>
+                                </a>
+                            </li>
+                            <li class="col col3 ispedestrian">
+                                <a href="#" title="Ajouter un bloc trottoir au profil de la route" data-block="sidewalk">
+                                    <div class="blockVisual">
+                                         <img src="../img/block_sidewalk.svg" class="" alt="Bloc trottoir"/>
+                                         <form novalidate class="size">
+                                            <div>
+                                                <div>
+                                                    <label for="dim_trottoir">
+                                                        <span class="desc">Veuillez indiquer la dimension de cet élément de la route :</span>
+                                                        <input maxlength="4" type="text" value="" placeholder="1,5" class="numeric" id="dim_trottoir"/>
+                                                        <span class="meters">mètre(s)</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                         </form>
+                                    </div>
+                                    <span class="blockTitle">Trottoir</span>
+                                    <button class="blockConfirm calltoaction">Insérer</button>
+                                </a>
+                            </li>
+                            <li class="col col3 iswhitespace">
+                                <a href="#" title="Ajouter un bloc espace libre au profil de la route" data-block="freespace">
+                                    <div class="blockVisual">
+                                         <img src="../img/block_freespace.svg" class="" alt=""/>
+                                         <form novalidate class="size">
+                                            <div>
+                                                <div>
+                                                    <label for="dim_freespace">
+                                                        <span class="desc">Veuillez indiquer la dimension de cet élément de la route :</span>
+                                                        <input maxlength="4" type="text" value="" class="numeric" id="dim_freespace"/>
+                                                        <span class="meters">mètre(s)</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                         </form>
+                                    </div>
+                                    <span class="blockTitle">Espace libre</span>
+                                    <button class="blockConfirm calltoaction">Insérer</button>
+                                </a>
+                            </li>
+                            <li class="col col3 isobstructing">
+                                <a href="#" title="Ajouter un bloc obstacle au profil de la route" data-block="obstacle">
+                                    <div class="blockVisual">
+                                         <img src="../img/block_obstacle.svg" class="" alt=""/>
+                                         <form novalidate class="size">
+                                            <div>
+                                                <div>
+                                                    <span class="desc">Veuillez indiquer la dimension de cet élément de la route :</span>
+                                                    <label for="dim_obstacle">
+                                                        <input maxlength="4" type="text" value="" class="numeric" id="dim_obstacle"/>
+                                                        <span class="meters">mètre(s)</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                         </form>
+                                    </div>
+                                    <span class="blockTitle">Obstacle</span>
+                                    <button class="blockConfirm calltoaction">Insérer</button>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="hiddenBlocks">
+            <div class="block parking isparking" data-block="parking">
+                <!--<span class="textaid">Cliquer pour choisir</span>-->
+                <div class="visual">
+                    <img src="../img/block_parking_new_left.svg" class="right" alt=""/>
+                    <img src="../img/block_parking_new.svg" class="left" alt=""/>
+                </div>
+                <div class="dimensions"></div>
+                <div class="type">parking</div>
+                <a href="#" class="closebt" title="Enlever ce bloc parking">&times;</a>
+                <a href="#" class="editbt" title="Modifier la taille de ce bloc parking"></a>
+            </div>
+            <div class="block parking-with-obstacles isobstructing isparking" data-block="parking-with-obstacles">
+                <!--<span class="textaid">Cliquer pour choisir</span>-->
+                <div class="visual">
+                    <img src="../img/block_parking_new_left_2.svg" class="right" alt=""/>
+                    <img src="../img/block_parking_new_2.svg" class="left" alt=""/>
+                </div>
+                <div class="dimensions"></div>
+                <div class="type">parking</div>
+                <a href="#" class="closebt" title="Enlever ce bloc parking avec obstacle">&times;</a>
+                <a href="#" class="editbt" title="Modifier la taille de ce bloc parking avec obstacle"></a>
+            </div>
+            <div class="block sidewalk ispedestrian"  data-block="sidewalk">
+                <!--<span class="textaid">Cliquer pour choisir</span>-->
+                <div class="visual">
+                    <img src="../img/block_sidewalk.svg" alt=""/>
+                </div>
+                <div class="dimensions"></div>
+                <div class="type">trottoir</div>
+                <a href="#" class="closebt" title="Enlever ce bloc trottoir">&times;</a>
+                <a href="#" class="editbt" title="Modifier la taille de ce bloc trottoir"></a>
+            </div>
+            <div class="block freespace iswhitespace"  data-block="freespace">
+                <!--<span class="textaid">Cliquer pour choisir</span>-->
+                <div class="visual">
+                    <img src="../img/block_freespace.svg" alt=""/>
+                </div>
+                <div class="dimensions"></div>
+                <div class="type">espace libre</div>
+                <a href="#" class="closebt" title="Enlever ce bloc espace libre">&times;</a>
+                <a href="#" class="editbt" title="Modifier la taille de ce bloc espace libre"></a>
+            </div>
+            <div class="block obstacle isobstructing"  data-block="obstacle">
+                <!--<span class="textaid">Cliquer pour choisir</span>-->
+                <div class="visual">
+                    <img src="../img/block_obstacle.svg" alt=""/>
+                </div>
+                <div class="dimensions"></div>
+                <div class="type">Obstacle</div>
+                <a href="#" class="closebt" title="Enlever ce bloc obstacle">&times;</a>
+                <a href="#" class="editbt" title="Modifier la taille de ce bloc obstacle"></a>
+            </div>
+        </div>
+    <footer aria-role="contentinfo">
+        <div class="copyright">
+            <span>&copy;2026 Ministère de la Mobilité et des Travaux publics</span>
+            <nav>
+                <ul>
+                    <li><a href="../politique-cookies/" target="_blank" rel="noopener" title="Ouvrir la page de politique de cookies - nouvelle fenêtre">Politique de cookies</a></li>
+                    <li><a href="../politique-confidentialite/" target="_blank" rel="noopener" title="Ouvrir la page de politique de confidentialité - nouvelle fenêtre">Politique de confidentialité</a></li>
+                    <li><a href="../mentions-legales/" target="_blank" rel="noopener" title="Ouvrir la page de mentions légales - nouvelle fenêtre">Mentions légales</a></li>
+                    <li><a href="https://geoportail.lu" target="_blank" rel="noopener" title="Ouvrir le site geoportail.lu - nouvelle fenêtre">geoportail.lu</a></li>
+                </ul>
+            </nav>
+            <div class="buttons">
+                <a href="mailto:contact@mmtp.etat.lu?subject=Veloplangen" id="triggerContactForm" class="email-contact"><span>Une question&nbsp;? Contactez-nous</span><span class="email-contact-address">contact@mmtp.etat.lu</span></a><a href="../veloplangen.zip" title="Télécharger toutes les fiches en format PDF sur un fichier ZIP - 88 Mo">Télécharger toutes les fiches</a><a href="https://binsfeld.lu" target="_blank" rel="noopener" title="Ouvrir le site binsfeld.lu - Nouvelle fenêtre">Digitalized by <img src="../img/binsfeld.svg" alt="binsfeld"/></a>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/contact-config.js" defer></script>
+    <script src="../js/site.js" defer></script>
+    <script src="../js/vendor/jquery-4.1.0.slim.min.js" defer></script>
+    <script src="../js/vendor/gsap-3.15.1.min.js" defer></script>
+    <script src="../js/vendor/gsap-3.15.1-CustomEase.min.js" defer></script>
+    <script src="../js/vendor/gsap-3.15.1-CustomWiggle.min.js" defer></script>
+    <script src="../js/simulation-rules.js" defer></script>
+    <script src="../js/simulator.js" defer></script>
+</body>
+</html>
